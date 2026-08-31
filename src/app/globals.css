@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  /* Surfaces */
+  --background: #0c1210;
+  --surface: #121a17;
+  --surface-hover: #182420;
+  --border: #223029;
+  --border-hover: #2e4038;
+
+  /* Text */
+  --foreground: #eef3f0;
+  --muted: #9db0a8;
+  --subtle: #5d6f66;
+
+  /* Accent */
+  --accent: #22c55e;
+  --accent-dark: #16a34a;
+
+  /* Status */
+  --status-ok: #22c55e;
+  --status-low: #eab308;
+  --status-out: #ef4444;
+
+  /* Fonts (mapped from next/font variables in layout.tsx) */
+  --font-display: var(--font-sora);
+  --font-sans: var(--font-inter);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-border: var(--border);
+  --color-border-hover: var(--border-hover);
+
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+
+  --color-accent: var(--accent);
+  --color-accent-dark: var(--accent-dark);
+
+  --color-status-ok: var(--status-ok);
+  --color-status-low: var(--status-low);
+  --color-status-out: var(--status-out);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--background);
+}
